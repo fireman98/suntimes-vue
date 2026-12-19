@@ -3,7 +3,7 @@
   "version": "0.2.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "prepare": "husky",
     "dev": "vite",
@@ -45,21 +45,21 @@
     "@vue/eslint-config-typescript": "14.9.0",
     "@vue/test-utils": "2.6.0",
     "@vue/tsconfig": "0.9.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-plugin-vue": "10.13.0",
     "husky": "9.1.7",
-    "jsdom": "31.0.1",
-    "lint-staged": "17.6.3",
-    "msw": "3.0.9",
+    "jsdom": "31.2.0",
+    "lint-staged": "17.7.0",
+    "msw": "3.0.10",
     "npm-run-all2": "9.1.0",
     "prettier": "3.10.2",
     "prettier-plugin-organize-imports": "4.3.0",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "typescript": "7.0.2",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "5.1.2",
-    "vue-tsc": "3.4.0"
+    "vue-tsc": "3.4.1"
   },
   "msw": {
     "workerDirectory": [
